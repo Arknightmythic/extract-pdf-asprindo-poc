@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+aiofiles
+python-dotenv
+
+# PDF extraction
+PyMuPDF        # fitz
+pdfplumber     # table extraction
+
+# OCR: Gemini (aktif jika OCR_PROVIDER=gemini)
+google-generativeai
+
+# OCR: Ollama (aktif jika OCR_PROVIDER=ollama)
+ollama
