@@ -33,7 +33,7 @@ async def health():
 @router.post("/extract-pdf")
 async def extract_pdf(
     file: UploadFile = File(...),
-    mode: str = Form(default="page"),  # "page" atau "section"
+    mode: str = Form(default=os.getenv("PDF_EXTRACT_MODE", "page")),
 ):
     """
     Terima file PDF, ekstrak teks, dan kembalikan hasilnya.
